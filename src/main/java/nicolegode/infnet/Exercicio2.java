@@ -1,4 +1,4 @@
-package nioolegode.infnet;
+package nicolegode.infnet;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
